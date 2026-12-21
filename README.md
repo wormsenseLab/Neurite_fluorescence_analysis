@@ -84,6 +84,7 @@ The algorithm will output traces of each neuron, with puncta identified as green
 The algorithm will output all the relevant dataframes as .pkl files. For all further analysis and plotting, read these .pkl in pandas and extract data as needed.
 
 # For more details about the code read the Wiki pages linked to this repository.
+https://github.com/wormsenseLab/Neurite_fluorescence_analysis/wiki
 
 # Use the following link to run the code in Google Colab:
 https://colab.research.google.com/github/wormsenseLab/Neurite_fluorescence_analysis/blob/main/Neurite_fluorescence_analysis_colab.ipynb
